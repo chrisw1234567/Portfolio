@@ -1,18 +1,5 @@
 <!DOCTYPE html>
-<!--
-================================================================================
-about.html — Your About Page
-================================================================================
 
-This is a secondary page. It shares the same CSS file as index.html, which means
-it automatically has the same styling. The header and footer are duplicated here
-to keep navigation consistent across pages.
-
-In larger projects, you'd use templates or includes to avoid this duplication.
-For now, if you change the header in one file, remember to change it in the other.
-
-================================================================================
--->
 <html lang="en">
 
 <head>
@@ -23,38 +10,23 @@ For now, if you change the header in one file, remember to change it in the othe
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
     <link rel="manifest" href="/site.webmanifest">
-    <!--
-    Each page can have its own description. This helps search engines understand
-    what this particular page is about.
-    -->
 
     <title>About Me | My Portfolio</title>
-    <!--
-    A common pattern: [Page Name] | [Site Name]
-    This helps users identify tabs and appears in search results.
-    -->
 
     <link rel="stylesheet" href="styles.css">
-    <!--
-    Same stylesheet as index.html—this is why both pages look consistent.
-    -->
-
-    <!-- Exercise 25: Add your favicon link here too
-    <link rel="icon" type="image/x-icon" href="favicon.ico">
-    -->
+    <!--style sheet reference-->
 </head>
 
 <body>
 
     <a href="#main" class="skip-link">Skip to main content</a>
     <!--
-    The same skip link as on index.html. See the comment there.
+    Main content skip
     -->
 
     <header>
         <!--
-        This header is identical to index.html. On a real site, you'd want
-        to keep these in sync.
+        Header! (identical to index.html)
         -->
         <div class="container header-content">
             <a href="index.html" class="logo">My Portfolio</a>
@@ -64,16 +36,7 @@ For now, if you change the header in one file, remember to change it in the othe
                     <li><a href="index.html">Home</a></li>
                     <li><a href="about.html" class="active">About</a></li>
                     <li><a href="media.html">Media</a></li>
-                    <!--
-                    Notice class="active" on the About link. This indicates
-                    the current page. You could style .active differently in
-                    CSS to show users where they are.
-                    -->
                     <li><a href="index.html#skills">Skills</a></li>
-                    <!--
-                    index.html#skills links to the index page and then scrolls
-                    to the element with id="skills". This works across pages.
-                    -->
                     <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
@@ -83,9 +46,8 @@ For now, if you change the header in one file, remember to change it in the othe
     <main id="main">
 
         <section class="section page-header">
-            <!--
-            A simpler header for secondary pages—not as tall as the homepage hero.
-            -->
+            <!--header wow!-->
+
             <div class="container">
                 <h1>About Me</h1>
                 <p class="page-subtitle">Get to know me better</p>
@@ -95,26 +57,12 @@ For now, if you change the header in one file, remember to change it in the othe
         <section class="section">
             <div class="container">
                 <article class="about-content">
-                    <!--
-                    The <article> element indicates self-contained content that
-                    could stand on its own. It's appropriate for blog posts,
-                    news articles, or in this case, an about-me section.
-                    -->
 
                     <h2>My Background</h2>
 
                     <p>
                        I was originally born in Canada and lived there until 2012 when I moved to Ireland and have been living here ever since.
                     </p>
-
-                    <p>
-                        meow
-                    </p>
-
-                    <!--
-                    → Exercise 25: Replace all this placeholder content with
-                      real information about yourself.
-                    -->
 
                     <h2>Why Web Development?</h2>
 
@@ -129,12 +77,10 @@ For now, if you change the header in one file, remember to change it in the othe
                         <ul class="skills-list">
                             <li>HTML5 & Semantic Markup</li>
                             <li>CSS3 & Responsive Design</li>
+                            <li>Python</li>
                             <li>Version Control with Git</li>
                             <li>GitHub & GitHub Pages</li>
                         </ul>
-                        <!--
-                        Update this list with what you're actually learning.
-                        -->
                     </div>
 
                     <h2>My Goals</h2>
@@ -147,9 +93,6 @@ For now, if you change the header in one file, remember to change it in the othe
         </section>
 
         <section class="section cta-section">
-            <!--
-            CTA stands for "call to action"—encouraging visitors to do something.
-            -->
             <div class="container">
                 <h2>Want to See My Work?</h2>
                 <p>Check out my portfolio homepage or get in touch.</p>

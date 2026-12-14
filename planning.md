@@ -1,1 +1,3 @@
 The purpose of my website is to share things I'm interested in while also giving some insight into my life and what brought me here. (but mainly the cool stuff I want to share)
+
+The data I want to display is related to data centers and global warming, currently my plan is to use average monthly temperatures (https://ourworldindata.org/grapher/average-monthly-surface-temperature) and the share of electricity demand used by data centers (https://ourworldindata.org/grapher/data-centers-share-electricity-demand?tab=table&time=2025) I hope they can visualize the effect that datac centers have on our world.

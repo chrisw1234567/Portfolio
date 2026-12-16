@@ -1,45 +1,3 @@
-/*
-================================================================================
-styles.css — The Stylesheet
-================================================================================
-
-This file controls how your HTML looks. Both index.html and about.html link
-to this same file, which is why they share the same styling.
-
-The file is organized into sections. Use the table of contents below to find
-specific areas, or just scroll through to explore.
-
-Table of Contents:
-1. CSS Variables
-2. Reset & Base Styles
-3. Typography
-4. Layout & Container
-5. Header & Navigation
-6. Hero Section
-7. Sections & Cards
-8. Buttons
-9. About Page
-10. Footer
-11. Images
-12. Utilities
-13. Responsive Styles (Media Queries)
-
-================================================================================
-*/
-
-
-/*
-================================================================================
-1. CSS VARIABLES
-================================================================================
-
-Variables let you define values once and reuse them throughout. They're defined
-with -- prefix and used with var(). Changing a variable here changes it
-everywhere it's used.
-
-→ Exercise 13: Try changing these colors and watch what happens
-*/
-
 :root {
     /* Colors */
     --primary-color: #5F1A37;
@@ -47,12 +5,6 @@ everywhere it's used.
     --accent-color: #8E4162;
     --text-dark: #2c3e50;
     --text-light: #6A5B6E;
-    /*
-    The accent and light-text colors are chosen so that text stays readable:
-    white on the accent color, and light text on the light background, both
-    pass the 4.5 to 1 contrast ratio that accessibility guidelines ask for.
-    If you change them, a contrast checker will tell you whether they still pass.
-    */
     --white: #ffffff;
     --light-gray: #f8f9fa;
 
@@ -82,32 +34,14 @@ everywhere it's used.
 }
 
 
-/*
-================================================================================
-2. RESET & BASE STYLES
-================================================================================
-
-Browsers have default styles that vary. These rules create a consistent
-starting point.
-*/
-
 * {
     margin: 0
     padding: 0;
     box-sizing: border-box;
-    /*
-    box-sizing: border-box makes width include padding and border.
-    Without this, a 200px wide element with 20px padding would actually
-    be 240px wide. With border-box, it stays 200px and the content shrinks.
-    */
 }
 
 html {
     scroll-behavior: smooth;
-    /*
-    Makes anchor links (#section) scroll smoothly instead of jumping.
-    → Exercise 12: Click a navigation link to see this in action
-    */
 }
 
 body {
@@ -118,18 +52,8 @@ body {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
-    /*
-    Flexbox on body with column direction helps position the footer.
-    → Exercise 21: See how margin-top: auto on footer uses this
-    */
 }
 
-
-/*
-================================================================================
-3. TYPOGRAPHY
-================================================================================
-*/
 
 h1, h2, h3, h4, h5, h6 {
     font-weight: 700;
@@ -147,7 +71,6 @@ p {
 
 p:last-child {
     margin-bottom: 0;
-    /* Removes bottom margin from the last paragraph in a container */
 }
 
 strong { font-weight: 700; }
@@ -167,19 +90,9 @@ a:hover {
 a:focus {
     outline: 2px solid var(--accent-color);
     outline-offset: 2px;
-    /*
-    Focus styles are essential for keyboard navigation.
-    → Exercise 23: Press Tab to move through links and see this outline
-    */
+
 }
 
-/*
-The skip link is the first link on every page. It is hidden until a keyboard
-user presses Tab, then it appears at the top left. Following it jumps past
-the navigation to the main content. Screen readers still announce it while it
-is hidden, because clip hides it visually without removing it from the page.
-→ Exercise 23: Press Tab once on a freshly loaded page to see it
-*/
 .skip-link {
     position: absolute;
     left: 0;
@@ -203,34 +116,13 @@ is hidden, because clip hides it visually without removing it from the page.
 }
 
 
-/*
-================================================================================
-4. LAYOUT & CONTAINER
-================================================================================
-*/
 
 .container {
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 var(--spacing-md);
-    /*
-    max-width prevents content from stretching too wide on large screens.
-    margin: 0 auto centers the container (auto left/right margins split
-    available space evenly).
-    
-    → Exercise 19: Try changing max-width or removing margin: 0 auto
-    */
-}
 
-
-/*
-================================================================================
-5. HEADER & NAVIGATION
-================================================================================
-
-→ Exercise 20: Explore position: sticky here
-*/
 
 header {
     background-color: var(--primary-color);
@@ -247,10 +139,6 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /*
-    Flexbox places logo on left, nav on right.
-    justify-content: space-between pushes them to opposite ends.
-    */
 }
 
 .logo {
@@ -269,7 +157,6 @@ header {
     display: flex;
     list-style: none;
     gap: var(--spacing-md);
-    /* gap creates space between flex items */
 }
 
 .main-nav a {
@@ -290,21 +177,10 @@ header {
 }
 
 
-/*
-================================================================================
-6. HERO SECTION
-================================================================================
-
-→ Exercise 14: Try changing the background to a gradient
-→ Exercise 17: Experiment with text-align
-*/
 
 .hero {
     background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
-    /*
-    Try replacing with:
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
-    */
+
     color: var(--white);
     text-align: center;
     padding: var(--spacing-xl) 0;
@@ -321,17 +197,6 @@ header {
     opacity: 0.9;
 }
 
-
-/*
-================================================================================
-7. SECTIONS & CARDS
-================================================================================
-
-→ Exercise 15: Explore padding here
-→ Exercise 16: Experiment with border-radius and borders
-→ Exercise 18: Try adding section-specific styles
-→ Exercise 22: Add hover effects
-*/
 
 .section {
     padding: var(--spacing-xl) 0;
@@ -354,10 +219,7 @@ header {
     border-radius: var(--radius-md);
     box-shadow: var(--shadow-md);
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
-    /*
-    The transition property here makes hover animations smooth.
-    → Exercise 22: Add the .card:hover rule below
-    */
+
 }
 .card:hover {
     transform: translateY(-5px);
@@ -374,7 +236,6 @@ header {
 }
 */
 
-/* Contact section styling (for Exercise 11) */
 .contact-section {
     background-color: var(--primary-color);
     color: var(--white);
@@ -397,13 +258,6 @@ header {
   border-color: var(--light-gray);
   color: var(--primary-color);
 }
-
-
-/*
-================================================================================
-8. BUTTONS
-================================================================================
-*/
 
 .btn {
     display: inline-block;
@@ -447,16 +301,11 @@ header {
 }
 
 
-/*
-================================================================================
-9. ABOUT PAGE
-================================================================================
-*/
 
 .about-content {
     max-width: 800px;
     margin: 0 auto;
-    /* Narrower width for readability */
+
 }
 
 .about-content h2 {
@@ -477,13 +326,6 @@ header {
 }
 
 
-/*
-================================================================================
-10. FOOTER
-================================================================================
-
-→ Exercise 21: Notice margin-top: auto and how it works with flexbox on body
-*/
 
 footer {
     background-color: var(--primary-color);
@@ -491,11 +333,7 @@ footer {
     padding: var(--spacing-md) 0;
     text-align: center;
     margin-top: auto;
-    /*
-    margin-top: auto pushes the footer to the bottom because body is
-    display: flex with flex-direction: column. The auto margin takes up
-    all available space above the footer.
-    */
+
 }
 
 footer p {
@@ -503,14 +341,6 @@ footer p {
     opacity: 0.9;
 }
 
-
-/*
-================================================================================
-11. IMAGES
-================================================================================
-
-→ Exercise 9: Add an image and use these styles
-*/
 
 .profile-image {
     margin: var(--spacing-md) auto;
@@ -569,7 +399,6 @@ footer p {
     .header-content {
         flex-direction: column;
         gap: var(--spacing-sm);
-        /* Stack logo and nav vertically on smaller screens */
     }
 
     .main-nav ul {
@@ -600,7 +429,7 @@ footer p {
 }
 
 .table-wrapper {
-  overflow-x: auto;              /* scrolls sideways on small screens */
+  overflow-x: auto;
   margin: 1.5rem 0;
   border: 1px solid #e2e8f0;
   border-radius: 8px;
@@ -610,7 +439,7 @@ footer p {
   width: 100%;
   max-width: 640px;
   border-collapse: collapse;
-  font-variant-numeric: tabular-nums;  /* digits line up in columns */
+  font-variant-numeric: tabular-nums;
 }
 
 .data-table caption {
@@ -628,7 +457,7 @@ footer p {
 
 .data-table th:first-child,
 .data-table td:first-child {
-  text-align: left;              /* year column on the left */
+  text-align: left;
 }
 
 .data-table thead th {
@@ -637,7 +466,7 @@ footer p {
 }
 
 .data-table tbody tr:nth-child(even) {
-  background: #f8fafc;           /* zebra striping */
+  background: #f8fafc;
 }
 
 .data-table tbody tr:hover {
@@ -650,15 +479,3 @@ footer p {
   font-size: 0.9rem;
   color: #64748b;
 }
-/*
-================================================================================
-END OF STYLESHEET
-================================================================================
-
-As you work through the exercises, you'll encounter most of these rules.
-The comments point to relevant exercises, but feel free to experiment with
-anything that catches your interest.
-
-If something breaks, that's useful information—you've learned what that
-rule does. You can always undo changes or start fresh.
-*/

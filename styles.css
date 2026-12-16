@@ -131,7 +131,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-
+    
     position: sticky + top: 0
 }
 
@@ -250,7 +250,7 @@ header {
     background-color: var(--white);
     color: var(--primary-color);
     border-color: var(--primary-color);
-
+    
 }
 
 .contact-section .btn:hover {
@@ -418,16 +418,15 @@ footer p {
     .hero h1 {
         font-size: 1.75rem;
     }
-
+    
     .container {
         padding: 0 1rem;
     }
-
+    
     .card {
         padding: 1rem;
     }
 }
-
 
 .table-wrapper {
   overflow-x: auto;

@@ -122,7 +122,7 @@ a:focus {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 var(--spacing-md);
-}
+
 
 header {
     background-color: var(--primary-color);
@@ -131,7 +131,7 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    
+
     position: sticky + top: 0
 }
 
@@ -250,7 +250,7 @@ header {
     background-color: var(--white);
     color: var(--primary-color);
     border-color: var(--primary-color);
-    
+
 }
 
 .contact-section .btn:hover {
@@ -418,16 +418,17 @@ footer p {
     .hero h1 {
         font-size: 1.75rem;
     }
-    
+
     .container {
         padding: 0 1rem;
     }
-    
+
     .card {
         padding: 1rem;
     }
 }
-/*
+
+
 .table-wrapper {
   overflow-x: auto;
   margin: 1.5rem 0;

@@ -521,8 +521,9 @@ footer p {
     width: 100%;
     height: auto;
     border-radius: var(--radius-md);
-    width: 100% + height: auto keeps the image's aspect ratio.
-    The image scales to fit its container without distorting.
+    width: 100% + height: auto 
+    /*keeps the image's aspect ratio.
+    The image scales to fit its container without distorting. */
 }
 
 .profile-image figcaption {

@@ -651,6 +651,16 @@ footer p {
   font-size: 0.9rem;
   color: #64748b;
 }
+
+.chart {
+    margin: 2rem 0;
+}
+.chart img{
+    display: block;
+    width: 100%
+    max-width: 900px;
+    height: auto;
+}
 /*
 ================================================================================
 END OF STYLESHEET

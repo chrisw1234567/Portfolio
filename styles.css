@@ -42,8 +42,8 @@ everywhere it's used.
 
 :root {
     /* Colors */
-    --primary-color: #5F1A37;
-    --secondary-color: #A1869E;
+    --primary-color: #EEAECA;
+    --secondary-color: #93BBDF;
     --accent-color: #8E4162;
     --text-dark: #2c3e50;
     --text-light: #6A5B6E;
@@ -300,7 +300,7 @@ header {
 */
 
 .hero {
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
     /*
     Try replacing with:
     background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
@@ -376,7 +376,7 @@ header {
 
 /* Contact section styling (for Exercise 11) */
 .contact-section {
-    background-color: var(--primary-color);
+    background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
     color: var(--white);
     text-align: center;
 }

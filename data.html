@@ -31,124 +31,526 @@
     </header>
     <main id="main">
         <h1>Data</h1>
-        <p>Surface temperature from <a href="https://ourworldindata.org/grapher/average-monthly-surface-temperature">Our World in Data</a>, grouped by region.</p>
+        <p>Surface temperature from <a href="https://ourworldindata.org/grapher/average-monthly-surface-temperature">Our World in Data</a>, grouped by NIAD region.</p>
+        <!--I used an LLM to average the data by year in the NIAD regions to condense the data and not have 100,000 lines here-->
 
-        <section aria-labelledby="temp-heading">
-            <h2 id="temp-heading">Average surface temperature by region</h2>
-
-            <div class="table-wrapper">
-                <table class="data-table">
-                    <caption>Average annual surface temperature by region, 2010 - 2025 (°C)</caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Year</th>
-                            <th scope="col">Europe</th>
-                            <th scope="col">Asia</th>
-                            <th scope="col">Americas</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                    <tr>
-                        <th scope="row">2010</th>
-                        <td>8.3</td>
-                        <td>19.1</td>
-                        <td>20.4</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2011</th>
-                        <td>9.2</td>
-                        <td>18.1</td>
-                        <td>20.1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2012</th>
-                        <td>8.9</td>
-                        <td>18.4</td>
-                        <td>20.3</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2013</th>
-                        <td>9.0</td>
-                        <td>18.5</td>
-                        <td>20.2</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2014</th>
-                        <td>9.7</td>
-                        <td>18.5</td>
-                        <td>20.3</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2015</th>
-                        <td>9.6</td>
-                        <td>18.8</td>
-                        <td>20.6</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2016</th>
-                        <td>9.3</td>
-                        <td>19.0</td>
-                        <td>20.6</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2017</th>
-                        <td>9.3</td>
-                        <td>18.8</td>
-                        <td>20.5</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2018</th>
-                        <td>9.6</td>
-                        <td>19.0</td>
-                        <td>20.3</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2019</th>
-                        <td>9.8</td>
-                        <td>19.0</td>
-                        <td>20.6</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2020</th>
-                        <td>9.9</td>
-                        <td>18.9</td>
-                        <td>20.6</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2021</th>
-                        <td>9.0</td>
-                        <td>19.1</td>
-                        <td>20.5</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2022</th>
-                        <td>9.8</td>
-                        <td>18.9</td>
-                        <td>20.3</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2023</th>
-                        <td>10.0</td>
-                        <td>19.3</td>
-                        <td>21.0</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2024</th>
-                        <td>10.4</td>
-                        <td>19.4</td>
-                        <td>21.1</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">2025</th>
-                        <td>9.9</td>
-                        <td>19.2</td>
-                        <td>20.7</td>
-                    </tr>
-                    </tbody>
-                </table>
-            </div>
-
-            <p class="source">Each value is the average of the monthly temperatures of every country in the region for that year.</p>  
+        <table class="table table-bordered table-hover table-condensed">
+<thead><tr><th title="Field #1">Entity</th>
+<th title="Field #2">Year</th>
+<th title="Field #3">Yearly average</th>
+</tr></thead>
+<tbody><tr>
+<td>Africa (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">24.8689</td>
+</tr>
+<tr>
+<td>Africa (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">25.0045</td>
+</tr>
+<tr>
+<td>Africa (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">24.6862</td>
+</tr>
+<tr>
+<td>Africa (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">25.217</td>
+</tr>
+<tr>
+<td>Africa (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">25.46</td>
+</tr>
+<tr>
+<td>Africa (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">25.0094</td>
+</tr>
+<tr>
+<td>Antarctica (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">-33.4838</td>
+</tr>
+<tr>
+<td>Antarctica (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">-34.2644</td>
+</tr>
+<tr>
+<td>Antarctica (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">-33.7445</td>
+</tr>
+<tr>
+<td>Antarctica (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">-33.8643</td>
+</tr>
+<tr>
+<td>Antarctica (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">-33.6307</td>
+</tr>
+<tr>
+<td>Antarctica (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">-32.9305</td>
+</tr>
+<tr>
+<td>Arctic Ocean (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">-6.7095</td>
+</tr>
+<tr>
+<td>Arctic Ocean (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">-7.4603</td>
+</tr>
+<tr>
+<td>Arctic Ocean (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">-7.2256</td>
+</tr>
+<tr>
+<td>Arctic Ocean (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">-7.1101</td>
+</tr>
+<tr>
+<td>Arctic Ocean (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">-6.8131</td>
+</tr>
+<tr>
+<td>Arctic Ocean (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">-6.3828</td>
+</tr>
+<tr>
+<td>Asia (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">9.9044</td>
+</tr>
+<tr>
+<td>Asia (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">9.4111</td>
+</tr>
+<tr>
+<td>Asia (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">9.6334</td>
+</tr>
+<tr>
+<td>Asia (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">9.7938</td>
+</tr>
+<tr>
+<td>Asia (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">9.9916</td>
+</tr>
+<tr>
+<td>Asia (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">9.8511</td>
+</tr>
+<tr>
+<td>Australia (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">22.5838</td>
+</tr>
+<tr>
+<td>Australia (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">21.9685</td>
+</tr>
+<tr>
+<td>Australia (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">21.8782</td>
+</tr>
+<tr>
+<td>Australia (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">22.4298</td>
+</tr>
+<tr>
+<td>Australia (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">22.7935</td>
+</tr>
+<tr>
+<td>Australia (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">22.6418</td>
+</tr>
+<tr>
+<td>Baltic Sea (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">9.1807</td>
+</tr>
+<tr>
+<td>Baltic Sea (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">7.7925</td>
+</tr>
+<tr>
+<td>Baltic Sea (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">8.2267</td>
+</tr>
+<tr>
+<td>Baltic Sea (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">7.9573</td>
+</tr>
+<tr>
+<td>Baltic Sea (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">8.4674</td>
+</tr>
+<tr>
+<td>Baltic Sea (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">8.5819</td>
+</tr>
+<tr>
+<td>Europe (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">8.1935</td>
+</tr>
+<tr>
+<td>Europe (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">6.9156</td>
+</tr>
+<tr>
+<td>Europe (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">7.7529</td>
+</tr>
+<tr>
+<td>Europe (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">7.9567</td>
+</tr>
+<tr>
+<td>Europe (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">8.2231</td>
+</tr>
+<tr>
+<td>Europe (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">8.2027</td>
+</tr>
+<tr>
+<td>Mediterranean Region (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">18.7674</td>
+</tr>
+<tr>
+<td>Mediterranean Region (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">18.6621</td>
+</tr>
+<tr>
+<td>Mediterranean Region (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">18.8417</td>
+</tr>
+<tr>
+<td>Mediterranean Region (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">19.1208</td>
+</tr>
+<tr>
+<td>Mediterranean Region (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">19.4884</td>
+</tr>
+<tr>
+<td>Mediterranean Region (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">19.1551</td>
+</tr>
+<tr>
+<td>North America (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">3.4073</td>
+</tr>
+<tr>
+<td>North America (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">3.8106</td>
+</tr>
+<tr>
+<td>North America (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">3.2815</td>
+</tr>
+<tr>
+<td>North America (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">4.2361</td>
+</tr>
+<tr>
+<td>North America (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">4.4047</td>
+</tr>
+<tr>
+<td>North America (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">4.0443</td>
+</tr>
+<tr>
+<td>North Atlantic Ocean (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">20.4468</td>
+</tr>
+<tr>
+<td>North Atlantic Ocean (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">20.5029</td>
+</tr>
+<tr>
+<td>North Atlantic Ocean (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">20.4454</td>
+</tr>
+<tr>
+<td>North Atlantic Ocean (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">20.8433</td>
+</tr>
+<tr>
+<td>North Atlantic Ocean (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">20.9304</td>
+</tr>
+<tr>
+<td>North Atlantic Ocean (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">20.5801</td>
+</tr>
+<tr>
+<td>North Pacific Ocean (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">20.7978</td>
+</tr>
+<tr>
+<td>North Pacific Ocean (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">20.5889</td>
+</tr>
+<tr>
+<td>North Pacific Ocean (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">20.6919</td>
+</tr>
+<tr>
+<td>North Pacific Ocean (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">20.886</td>
+</tr>
+<tr>
+<td>North Pacific Ocean (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">20.9744</td>
+</tr>
+<tr>
+<td>North Pacific Ocean (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">20.891</td>
+</tr>
+<tr>
+<td>Oceania (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">16.1862</td>
+</tr>
+<tr>
+<td>Oceania (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">16.2656</td>
+</tr>
+<tr>
+<td>Oceania (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">16.5155</td>
+</tr>
+<tr>
+<td>Oceania (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">16.2559</td>
+</tr>
+<tr>
+<td>Oceania (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">16.1616</td>
+</tr>
+<tr>
+<td>Oceania (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">16.3552</td>
+</tr>
+<tr>
+<td>South America (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">22.1512</td>
+</tr>
+<tr>
+<td>South America (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">21.8838</td>
+</tr>
+<tr>
+<td>South America (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">21.6633</td>
+</tr>
+<tr>
+<td>South America (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">22.4803</td>
+</tr>
+<tr>
+<td>South America (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">22.6229</td>
+</tr>
+<tr>
+<td>South America (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">22.0729</td>
+</tr>
+<tr>
+<td>South Atlantic Ocean (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">16.1079</td>
+</tr>
+<tr>
+<td>South Atlantic Ocean (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">16.1789</td>
+</tr>
+<tr>
+<td>South Atlantic Ocean (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">16.1779</td>
+</tr>
+<tr>
+<td>South Atlantic Ocean (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">16.3196</td>
+</tr>
+<tr>
+<td>South Atlantic Ocean (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">16.3153</td>
+</tr>
+<tr>
+<td>South Atlantic Ocean (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">16.0828</td>
+</tr>
+<tr>
+<td>South China and Easter Archipelagic Seas (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">27.2317</td>
+</tr>
+<tr>
+<td>South China and Easter Archipelagic Seas (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">27.1061</td>
+</tr>
+<tr>
+<td>South China and Easter Archipelagic Seas (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">27.112</td>
+</tr>
+<tr>
+<td>South China and Easter Archipelagic Seas (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">27.2939</td>
+</tr>
+<tr>
+<td>South China and Easter Archipelagic Seas (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">27.5787</td>
+</tr>
+<tr>
+<td>South China and Easter Archipelagic Seas (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">27.1685</td>
+</tr>
+<tr>
+<td>South Pacific Ocean (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">18.9447</td>
+</tr>
+<tr>
+<td>South Pacific Ocean (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">18.8832</td>
+</tr>
+<tr>
+<td>South Pacific Ocean (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">18.7857</td>
+</tr>
+<tr>
+<td>South Pacific Ocean (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">19.1371</td>
+</tr>
+<tr>
+<td>South Pacific Ocean (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">19.1448</td>
+</tr>
+<tr>
+<td>South Pacific Ocean (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">19.1687</td>
+</tr>
+<tr>
+<td>Southern Ocean (NIAID)</td>
+<td align="right">2020</td>
+<td align="right">-6.6034</td>
+</tr>
+<tr>
+<td>Southern Ocean (NIAID)</td>
+<td align="right">2021</td>
+<td align="right">-6.8429</td>
+</tr>
+<tr>
+<td>Southern Ocean (NIAID)</td>
+<td align="right">2022</td>
+<td align="right">-6.361</td>
+</tr>
+<tr>
+<td>Southern Ocean (NIAID)</td>
+<td align="right">2023</td>
+<td align="right">-6.192</td>
+</tr>
+<tr>
+<td>Southern Ocean (NIAID)</td>
+<td align="right">2024</td>
+<td align="right">-6.4451</td>
+</tr>
+<tr>
+<td>Southern Ocean (NIAID)</td>
+<td align="right">2025</td>
+<td align="right">-6.133</td>
+</tr>
+</tbody></table>
+            <p class="source">Each value is the averagetemperatures of every country in the region for that year.</p>  
         </section>
     </main>
 

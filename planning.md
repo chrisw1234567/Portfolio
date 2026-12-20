@@ -12,3 +12,9 @@ Data (data.html) Will be the dataset from ourworldindata.org
 
 My design decisions are pretty simple, I want everything to be in colors that I like with a simple layout (https://wireframe.cc/zfLBuF)
 
+Tools used:
+python with matplotlib for my regions.svg table
+ourworldindata for the dataset
+w3schools for simple tutorials
+I used CSV to HTML converters to display my data originally however decided to make it a graph with matplotlib for a "cleaner" result.
+

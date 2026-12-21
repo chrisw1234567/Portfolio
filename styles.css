@@ -466,8 +466,7 @@ footer p {
 
 audio {
     position: fixed;
-    left: 15px;
+    left: 1rem;
     top: 50%;
-    width: 300px;
-    transform: translate(50%, -50%) rotate(0deg);
+    transform: translateY(-50%);
 }

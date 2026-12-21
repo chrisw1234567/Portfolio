@@ -125,8 +125,9 @@ a:focus {
 .container {
     width: 100%;
     max-width: 1200px;
-    margin: 0 auto;
+    margin: 0; auto;
     padding: 0 var(--spacing-md);
+}
 
 header {
     background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
@@ -224,7 +225,6 @@ header {
     transform: translateY(-5px);
     box-shadow: var(--shadow-lg);
 }
-*/
 
 .skills-section {
     background-color: var(--light-gray);

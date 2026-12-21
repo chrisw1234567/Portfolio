@@ -469,6 +469,5 @@ audio {
     left: 27px;
     top: 50%;
     width: 300px;
-    transform: translate(50%, -50%) rotate(-90deg);
-    z-index: 200;
+    transform: translate(50%, -50%) rotate(0deg);
 }

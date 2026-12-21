@@ -30,7 +30,7 @@
 
 
 * {
-    margin: 0
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 
@@ -121,6 +121,7 @@ a:focus {
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 var(--spacing-md);
+}
 
 header {
     background: radial-gradient(circle,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
@@ -129,8 +130,6 @@ header {
     position: sticky;
     top: 0;
     z-index: 100;
-    
-    position: sticky + top: 0
 }
 
 .header-content {
@@ -335,7 +334,6 @@ footer p {
     width: 100%;
     height: auto;
     border-radius: var(--radius-md);
-    width: 100% + height: auto 
 }
 
 .profile-image figcaption {
@@ -349,13 +347,6 @@ footer p {
 .text-center { text-align: center; }
 .text-light { color: var(--text-light); }
 
-.skills-section {
-    background-color: var(--light-gray);
-}
-
-.skills-section .card {
-    border-left: 4px solid var(--accent-color);
-}
 .media-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
@@ -468,7 +459,7 @@ footer p {
 }
 .chart img{
     display: block;
-    width: 100%
+    width: 100%;
     max-width: 900px;
     height: auto;
 }

@@ -19,6 +19,7 @@ python with matplotlib for my regions.svg table
 ourworldindata for the dataset
 w3schools for simple tutorials
 I used CSV to HTML converters to display my data originally however decided to make it a graph with matplotlib for a "cleaner" result.
+I used VScode as my main code editor
 
 HTML began its life in 1991 when Tim Berners-Lee created the first HTML, it had eighteen tags to begin with. Later on numbered versions were created, HTML 2.0 in 1995, 3.2 in 1997 and 4.01 in 1999. After that a group of browser makers continued the work and HTML 5 became the official standard for web development in 2014.
 

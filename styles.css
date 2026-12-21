@@ -9,6 +9,7 @@
     --light-gray: #f8f9fa;
 
     /* Spacing - rem units scale with user's font size preferences */
+    /*
     --spacing-xs: 0.5rem;
     --spacing-sm: 1rem;
     --spacing-md: 2rem;
@@ -16,18 +17,22 @@
     --spacing-xl: 4rem;
 
     /* Typography */
+    /*
     --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 
     /* Animation */
+    /*
     --transition-fast: 0.2s ease;
     --transition-normal: 0.3s ease;
 
     /* Border radius */
+    /*
     --radius-sm: 4px;
     --radius-md: 8px;
     --radius-lg: 16px;
 
     /* Shadows */
+    /*
     --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
     --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.1);
     --shadow-lg: 0 8px 25px rgba(0, 0, 0, 0.15);

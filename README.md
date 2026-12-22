@@ -9,13 +9,14 @@ MEDIA: Links and brief descriptions of the videos / other media I have linked.
 DATA: Surface temperature data generated with data from ourworldindata and displayed using matplotlib.
 
 ## Technologies and resources used:
--python with matplotlib for my regions.svg graph
--ourworldindata for the dataset (https://ourworldindata.org/grapher/average-monthly-surface-temperature)
--w3schools for simple tutorials
--I used CSV to HTML converters to display my data originally however decided to make it a graph with matplotlib for a "cleaner" result.
--I used VScode as my main code editor
--Dewlab (https://deweydex.github.io/)
--Github
+
+- Python with matplotlib for my regions.svg graph
+- [Our World in Data](https://ourworldindata.org/grapher/average-monthly-surface-temperature) for the dataset
+- W3Schools for simple tutorials
+- CSV to HTML converters to display my data originally, but I later made it a graph with matplotlib for a "cleaner" result
+- VS Code as my main code editor
+- [Dewlab](https://deweydex.github.io/)
+- GitHub
 
 ## Credits:
 Joshua Aaron for teaching me all of this content and providing the template for the portfolio
